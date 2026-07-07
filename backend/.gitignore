@@ -1,0 +1,13 @@
+node_modules/
+.env
+uploads/
+storyboard.db
+*.db
+
+# Old Python files (can be deleted)
+app/
+venv/
+requirements.txt
+__pycache__/
+*.pyc
+cleanup_python.bat
